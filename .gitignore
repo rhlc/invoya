@@ -1,5 +1,5 @@
 # Binaries
-invoya
+/invoya
 *.exe
 *.dll
 *.so
