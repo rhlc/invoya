@@ -1,0 +1,33 @@
+# Binaries
+invoya
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go
+/vendor/
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+pgdata/
+
+# Frontend
+web/node_modules/
+web/dist/
+
+# Test
+*.test
+coverage.out
